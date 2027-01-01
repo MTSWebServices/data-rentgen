@@ -39,7 +39,7 @@ dependencies = [
   "alembic~=1.20.0",
   "sqlalchemy[asyncio]~=2.1.4",
   "sqlalchemy-utils~=0.43.0",
-  "uvicorn>=0.54,<0.56",
+  "uvicorn>=0.54,<0.59",
   "pyyaml~=6.0.3",
   "python-json-logger~=4.2.0",
   "coloredlogs~=15.0.1",
@@ -68,7 +68,7 @@ exclude = ["mddocs", "tests"]
 
 [project.optional-dependencies]
 server = [
-  "fastapi~=0.165.0",
+  "fastapi>=0.165,<0.171",
   "starlette-exporter~=0.24.0",
   "asgi-correlation-id~=5.0.0",
   "pyjwt~=2.15.1",
@@ -78,14 +78,14 @@ server = [
 ]
 consumer = [
   "faststream[kafka,cli,prometheus]~=0.7.9",
-  "cramjam~=2.14.0",
+  "cramjam>=2.14,<2.16",
 ]
 http2kafka = [
-  "fastapi~=0.165.0",
+  "fastapi>=0.165,<0.171",
   "starlette-exporter~=0.24.0",
   "asgi-correlation-id~=5.0.0",
   "faststream[kafka,cli]~=0.7.9",
-  "cramjam~=2.14.0",
+  "cramjam>=2.14,<2.16",
 ]
 postgres = [
   "asyncpg~=0.32.0",
@@ -100,21 +100,21 @@ seed = [
 [dependency-groups]
 test = [
   "pytest~=9.2.0",
-  "httpx2~=2.16.0",
+  "httpx2>=2.16,<2.19",
   "pytest-asyncio~=1.5.0",
   "pytest-randomly~=5.1.0",
   "pytest-rerunfailures~=16.3",
   "pytest-clarity~=1.0.1",
   "pytest-pretty~=1.3.0",
-  "coverage~=7.17.0",
+  "coverage>=7.17,<7.19",
   "psycopg2-binary~=2.9.11",
   "respx~=0.23.1",
   "dirty_equals~=0.11",
   "gevent~=26.5",
 ]
 dev = [
-  "mypy~=2.4.0",
-  "prek~=0.5.5",
+  "mypy>=2.4,<2.6",
+  "prek>=0.5.5,<0.7.0",
   "ruff~=0.17.0",
   "sqlalchemy[asyncio,mypy]~=2.1.4",
   "types-pyyaml",
@@ -128,9 +128,9 @@ mddocs = [
   "mkdocs-material~=9.8.0",
   "mkdocstrings[python]~=1.0.3",
   "mkdocs-autorefs~=1.4.4",
-  "pymdown-extensions~=13.1.2",
+  "pymdown-extensions>=13.1.2,<14.2.0",
   "griffe-inherited-docstrings~=1.1.3",
-  "griffe-pydantic~=1.3.1",
+  "griffe-pydantic>=1.3.1,<1.5.0",
   "mkdocs-literate-nav~=0.6.1",
   "mkdocs-towncrier~=0.1.5",
   "towncrier~=26.9.0",
